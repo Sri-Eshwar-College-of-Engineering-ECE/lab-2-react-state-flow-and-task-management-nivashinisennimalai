@@ -1,0 +1,43 @@
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:linear-gradient(135deg,#5f72bd,#9b23ea);
+min-height:100vh;
+}
+
+.container{
+width:100%;
+text-align:center;
+padding-top:40px;
+}
+
+.title{
+color:white;
+font-size:40px;
+margin-bottom:30px;
+}
+
+/* Input Box */
+.input-section{
+background:#f5f5f7;
+padding:15px;
+border-radius:15px;
+width:420px;
+margin:auto;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Task Wrapper */
+.task-wrapper{
+background:#f0f1f5;
+width:55%;
+margin:30px auto;
+padding:25px;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+text-align:left;
+}
+
+.task-wrapper h2{
+margin-bottom:20px;
+}

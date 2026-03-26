@@ -1,0 +1,48 @@
+.task-input{
+display:flex;
+gap:10px;
+justify-content:center;
+align-items:center;
+}
+
+.task-input input{
+padding:10px 12px;
+border-radius:10px;
+border:1px solid #ddd;
+font-size:14px;
+outline:none;
+font-family: 'Segoe UI', 'Poppins', sans-serif;
+}
+.task-input input:focus{
+border-color:#667eea;
+box-shadow:0 0 6px rgba(102,126,234,0.4);
+}
+/* Text input */
+.task-input input[type="text"]{
+width:140px;
+}
+
+/* Date input */
+.task-input input[type="date"]{
+width:160px;
+font-weight:500;
+color:#444;
+}
+
+/* Add button */
+.task-input button{
+background:linear-gradient(135deg,#667eea,#764ba2);
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.task-input button:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
